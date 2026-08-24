@@ -1,0 +1,16 @@
+# Arch build artifacts
+**/src/
+**/pkg/
+**/*.pkg.tar.*
+**/*.log
+
+# Downloaded source archives
+**/*.tar.gz
+**/*.tar.xz
+**/*.tar.zst
+**/*.zip
+
+# Editor files
+*.swp
+*.swo
+*~
